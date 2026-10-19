@@ -6,9 +6,8 @@ import { LazyMotion, domAnimation, m } from "framer-motion"
 import Search from "./Search"
 import { useState } from "react"
 import Script from "next/script"
-import { useCart } from "@/app/context/CartContext";
-import { ShoppingCart } from "lucide-react";
-
+import { useCart } from "@/app/context/CartContext"
+import { ShoppingCart } from "lucide-react"
 
 function Header() {
   const [menuOpen, setMenuOpen] = useState(true)
@@ -20,8 +19,7 @@ function Header() {
   // const closeMenu = () => {
   //   setMenuOpen(false)
   // }
-  const { cartCount } = useCart();
-
+  const { cartCount } = useCart()
 
   return (
     <LazyMotion features={domAnimation}>
@@ -81,16 +79,24 @@ function Header() {
                     {menuOpen && (
                       <div className="absolute left-0 hidden mb-2 transition-opacity duration-300 bg-white rounded-lg shadow-lg w-60 top-full group-hover:block -z-10 group-hover:z-20">
                         <ul className="">
-                              <li className="text-sm text-black duration-100 hover:pl-2 hover:bg-gray-100 hover:text-red-600">
+                          <li className="text-sm text-black duration-100 hover:pl-2 hover:bg-gray-100 hover:text-red-600">
                             <Link
                               onClick={toggleMenu}
                               href="/Golf"
                               className="block px-4 py-2"
                             >
-                              Golf Car 
+                              Golf Car
                             </Link>
                           </li>
-                           
+                          <li className="text-sm text-black duration-100 hover:pl-2 hover:bg-gray-100 hover:text-red-600">
+                            <Link
+                              onClick={toggleMenu}
+                              href="/Solar"
+                              className="block px-4 py-2"
+                            >
+                              Solar PV Solutions
+                            </Link>
+                          </li>
                           <li className="text-sm text-black duration-300 hover:bg-gray-100 hover:pl-2 hover:text-red-600">
                             <Link
                               onClick={toggleMenu}
@@ -181,7 +187,6 @@ function Header() {
                               Heavy Steel
                             </Link>
                           </li>
-                        
                         </ul>
                       </div>
                     )}
@@ -313,14 +318,14 @@ function Header() {
                             >
                               indstrial Sectors
                             </Link>
-                          </li> 
-                           <li className="text-sm text-black duration-100 hover:pl-2 hover:bg-gray-100 hover:text-red-600">
+                          </li>
+                          <li className="text-sm text-black duration-100 hover:pl-2 hover:bg-gray-100 hover:text-red-600">
                             <Link
                               onClick={toggleMenu}
-                               href="/projects#vene"
+                              href="/projects#vene"
                               className="block px-4 py-2"
                             >
-                             Ventilation System 
+                              Ventilation System
                             </Link>
                           </li>
                         </ul>
@@ -399,17 +404,20 @@ function Header() {
                 </li>
               </ul>
             </nav>
-          
-           <li className="relative cursor-pointer list-none">
-      <Link href="/cart">
-        <ShoppingCart size={26} className="text-black hover:text-red-600" />
-        {cartCount > 0 && (
-          <span className="absolute -top-2 -right-2 bg-red-600 text-white text-xs font-bold rounded-full px-1.5">
-            {cartCount}
-          </span>
-        )}
-      </Link>
-    </li>  <DropDown />
+            <li className="relative cursor-pointer list-none">
+              <Link href="/cart">
+                <ShoppingCart
+                  size={26}
+                  className="text-black hover:text-red-600"
+                />
+                {cartCount > 0 && (
+                  <span className="absolute -top-2 -right-2 bg-red-600 text-white text-xs font-bold rounded-full px-1.5">
+                    {cartCount}
+                  </span>
+                )}
+              </Link>
+            </li>{" "}
+            <DropDown />
           </m.header>
         </div>
       </nav>

@@ -380,7 +380,7 @@ function AllProducts() {
             >
               <div className="overflow-hidden md:h-[300px]">
                 <Image
-                  src={"/xv/bg.png"}
+                  src={"/xv/dd.jpg"}
                   alt="image"
                   width={900}
                   height={150}
@@ -415,7 +415,7 @@ function AllProducts() {
             >
               <div className="overflow-hidden md:h-[300px]">
                 <Image
-                  src={"/xv/xd.png"}
+                  src={"/xv/xxd.jpg"}
                   alt="image"
                   width={900}
                   height={150}
@@ -437,7 +437,7 @@ function AllProducts() {
                 </Link>
               </div>
             </m.div>
-             <m.div
+            <m.div
               initial={{ y: 250 }}
               whileInView={{ y: 0 }}
               transition={{
@@ -450,9 +450,7 @@ function AllProducts() {
             >
               <div className="overflow-hidden md:h-[300px]">
                 <Image
-                  src={
-                    "/golf/g1.png"
-                  }
+                  src={"/golf/g1.png"}
                   alt="image"
                   width={800}
                   height={150}
@@ -462,11 +460,50 @@ function AllProducts() {
               <div className="flex flex-col gap-6 px-6 pb-8">
                 <h2 className="text-2xl font-bold">Golf Cars</h2>
                 <p>
-                     We manufacture and assemble multi-seater electric golf carts locally, incorporating high-quality Egyptian
-                materials and 100% Egyptian labor.
+                  We manufacture and assemble multi-seater electric golf carts
+                  locally, incorporating high-quality Egyptian materials and
+                  100% Egyptian labor.
                 </p>
                 <Link
                   href={"/Golf"}
+                  className="bg-red-600 w-full rounded-xl text-white font-bold text-center py-4 hover:bg-gray-500 transition-all"
+                >
+                  See More
+                </Link>
+              </div>
+            </m.div>
+            <m.div
+              initial={{ y: 250 }}
+              whileInView={{ y: 0 }}
+              transition={{
+                duration: 1,
+                type: "spring",
+                stiffness: 50,
+                delay: 0.15,
+              }}
+              className="flex flex-col rounded-2xl shadow-2xl overflow-hidden bg-white"
+            >
+              <div className="overflow-hidden md:h-[300px]">
+                <Image
+                  src={"/xv/solar.png"}
+                  alt="Solar PV Panels"
+                  width={900}
+                  height={150}
+                  className="h-full w-full object-cover"
+                />
+              </div>
+
+              <div className="flex flex-col gap-6 px-6 pb-10 py-2">
+                <h2 className="text-2xl font-bold">Solar PV</h2>
+
+                <p>
+                  Discover reliable solar photovoltaic solutions designed to
+                  harness solar energy and support efficient, sustainable power
+                  generation.
+                </p>
+
+                <Link
+                  href={"/Solar"}
                   className="bg-red-600 w-full rounded-xl text-white font-bold text-center py-4 hover:bg-gray-500 transition-all"
                 >
                   See More
@@ -495,6 +532,7 @@ function AllProducts() {
                   className=""
                 />
               </div>
+
               <div className="flex flex-col gap-6 px-6 pb-8">
                 <h2 className="text-2xl font-bold">Others</h2>
                 <p>
