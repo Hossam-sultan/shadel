@@ -36,7 +36,7 @@ function Hero() {
             >
               <div className="flex items-center justify-between  pt-20 lg:pt-0">
                 <Image
-                  src="https://drive.google.com/uc?export=view&id=1E9n67LzNYQSWsMXSFpRXjhch4u_sRx9R"
+                  src="/zz.png"
                   width={400}
                   height={400}
                   alt="hero section image"
