@@ -52,7 +52,7 @@ const [addedItems, setAddedItems] = useState<string[]>([]);
           {items?.map((item) => (
             <div
               key={item._id}
-              className="bg-white rounded-3xl overflow-hidden flex flex-col gap-10 justify-between lg:w-[46%] xl:w-[30%] shadow-2xl "
+              className="bg-white rounded-3xl overflow-hidden flex flex-col gap-10 justify-between max-w-full lg:w-[46%] xl:w-[30%] shadow-2xl "
             >
               <div className="flex justify-center items-center max-h-[350px] overflow-hidden mx-auto pt-20">
                 {item.mainImage ? (
